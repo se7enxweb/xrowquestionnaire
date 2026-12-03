@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>xrow questionnaire</name>
-        <version>1.0.0</version>
+        <version>0.0.0.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) 1999-2011 xrow GmbH</copyright>
         <license>eZ Proprietary Use License v1.0</license>
         <info_url>http://projects.ez.no/xrowquestionnaire</info_url>

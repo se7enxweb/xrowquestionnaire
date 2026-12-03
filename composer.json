@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/xrowquestionnaire",
+    "description": "Questionnaires, Polls and Quizes for eZ Publish",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/xrowquestionnaire",
+    "authors": [
+        {
+            "name": "xrowgmbh",
+            "homepage": "https://github.com/xrowgmbh",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/xrowquestionnaire/issues",
+        "source": "https://github.com/se7enxweb/xrowquestionnaire"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "xrowquestionnaire",
+        "exponential-extension-name": "xrowquestionnaire",
+        "ezpublish-legacy-extension-name": "xrowquestionnaire"
+    }
+}
